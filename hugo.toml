@@ -1,0 +1,7 @@
+baseURL = "https://example.org/"
+languageCode = "en"
+title = "Freelancer Profile Check"
+
+[params]
+  faceseekRef = "YOURCODE"
+  description = "Stolen portfolio photos are common on gig sites. Check before you hire."
